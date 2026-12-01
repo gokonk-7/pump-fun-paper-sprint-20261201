@@ -2,3 +2,5 @@ kit/
 kit.tar.gz
 competition.json
 requirements.json
+__pycache__/
+*.pyc
